@@ -73,6 +73,13 @@ You can connect both servers. A change made through Meta’s server gets no Plai
 
 For account setup, credentials and the first read, use the [Plainrouter MCP quickstart](https://plainrouter.com/quickstart-mcp.md).
 
+## Workflow playbooks and free tools
+
+- [15 copy-paste Meta Ads MCP prompts](https://plainrouter.com/library/meta-ads-mcp-prompts)
+- [How to run a Meta Ads campaign audit with Claude, ChatGPT, or Cursor](https://plainrouter.com/library/meta-ads-campaign-audit-with-ai)
+- [Meta Ads budget optimization with AI agents (safe scaling & approvals)](https://plainrouter.com/library/meta-ads-mcp-budget-optimization)
+- [Free browser-local Meta CAPI tools](https://plainrouter.com/tools)
+
 ## Related open-source tools and benchmarks
 
 - [Meta Ads MCP Server Benchmarks (6 servers audited, including Meta's 111-tool official Ads MCP)](https://github.com/plainrouter/meta-ads-mcp-benchmarks)
