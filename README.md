@@ -65,7 +65,7 @@ Check that the returned account is the one you intended. A connected-server badg
 
 Meta hosts its own Ads MCP server at `https://mcp.facebook.com/ads` for its reporting and ad-management tools. Choose Plainrouter when you want to review changes in an approval queue and put your own arrival and conversion counts beside Meta’s figures.
 
-Ask mode holds every change for a person. Custom mode auto-approves only enabled agent action types. Full can automatically run pauses, budget decreases, individual-ad activation, image uploads and paused ad copies without a budget after policy checks. Every budget increase waits for a person's approval across Ask, Custom and Full modes. Passing workspace policy does not waive that approval. Creating a campaign or ad set, duplicating an ad set and resuming a paused campaign or ad set also always need a person.
+Ask waits for your approval on every change. In Custom, your switches decide which agent changes run on their own and which wait for a person. Full runs agent changes that pass admission and workspace policy automatically, including budget increases, campaign or ad-set creation, ad-set duplication, and campaign or ad-set activation.
 
 Changes that break a rule are blocked and appear in the Inbox. Every change that runs gets a decision receipt. New ads start paused. The kill switch stops further writes; it does not undo earlier ones.
 
