@@ -73,6 +73,14 @@ You can connect both servers. A change made through Meta’s server gets no Plai
 
 For account setup, credentials and the first read, use the [Plainrouter MCP quickstart](https://plainrouter.com/quickstart-mcp.md).
 
+## Client setup guides
+
+- [Codex Meta Ads MCP setup](https://plainrouter.com/agents/codex/meta)
+- [Claude Code Meta Ads MCP setup](https://plainrouter.com/agents/claude/meta)
+- [Cursor Meta Ads MCP setup](https://plainrouter.com/agents/cursor/meta)
+- [Meta Ads MCP limitations, scope, and safety controls](https://plainrouter.com/library/meta-ads-mcp-limitations)
+- [Meta Ads API setup, access tiers, and rate limits](https://plainrouter.com/library/meta-ads-api)
+
 ## Workflow playbooks and free tools
 
 - [15 copy-paste Meta Ads MCP prompts](https://plainrouter.com/library/meta-ads-mcp-prompts)
